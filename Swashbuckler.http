@@ -1,0 +1,6 @@
+@Swashbackler_HostAddress = http://localhost:8080
+
+GET {{Swashbackler_HostAddress}}/TournamentController/
+Accept: application/json
+
+###
